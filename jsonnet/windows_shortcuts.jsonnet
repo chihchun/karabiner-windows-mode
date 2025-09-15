@@ -171,10 +171,6 @@ local unless_remoteDesktop_hypervisor = k.condition(
            k.input('z', ['control']),
            k.outputKey('z', ['command']),
            unless_hypervisor_ide_remoteDesktop_terminalEmulator),
-    k.rule('F3',
-           k.input('f3'),
-           k.outputKey('g', ['command']),
-           unless_hypervisor_ide_remoteDesktop_terminalEmulator),
     ////////////////////////////////////////////////////////////////////////////////////////////////
     k.rule('1 (Cmd) [Open first pinned Dock app (Finder); +IDEs and Terminal Emulators]',
            k.input('1', ['command']),
