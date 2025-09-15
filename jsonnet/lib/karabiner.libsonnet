@@ -47,7 +47,6 @@
     key_code: key,
     [if key_is_modifier then null else 'modifiers']: {
       [if modifiers != null then 'mandatory']: modifiers,
-      optional: ['any'],
     },
   },
 
