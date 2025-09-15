@@ -288,5 +288,9 @@ local unless_remoteDesktop_hypervisor = k.condition(
            k.input('tab', ['option']),
            k.outputKey('tab', ['command']),
            k.condition('unless', bundle.hypervisors + bundle.remoteDesktops, file_paths.remoteDesktops)),
+    ////////////////////////////////////////////////////////////////////////////////////////////////
+    k.rule('S (Command+Shift) -> Screenshot',
+           k.input('s', ['command', 'shift']),
+           k.outputKey('5', ['command', 'shift'])),
   ],
 }
