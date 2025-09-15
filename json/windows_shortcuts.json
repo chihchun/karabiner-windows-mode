@@ -39,9 +39,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -96,9 +93,6 @@
                   "modifiers": {
                      "mandatory": [
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -154,9 +148,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -212,9 +203,6 @@
                   "modifiers": {
                      "mandatory": [
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -270,9 +258,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -324,11 +309,7 @@
                ],
                "from": {
                   "key_code": "home",
-                  "modifiers": {
-                     "optional": [
-                        "any"
-                     ]
-                  }
+                  "modifiers": { }
                },
                "to": [
                   {
@@ -382,9 +363,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -440,9 +418,6 @@
                   "modifiers": {
                      "mandatory": [
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -498,9 +473,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -552,11 +524,7 @@
                ],
                "from": {
                   "key_code": "end",
-                  "modifiers": {
-                     "optional": [
-                        "any"
-                     ]
-                  }
+                  "modifiers": { }
                },
                "to": [
                   {
@@ -609,9 +577,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -667,9 +632,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -725,9 +687,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -783,9 +742,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -841,9 +797,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -898,9 +851,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -955,9 +905,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1013,9 +960,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1071,9 +1015,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1128,9 +1069,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1185,9 +1123,6 @@
                   "modifiers": {
                      "mandatory": [
                         "left_control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1242,9 +1177,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1299,9 +1231,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1356,9 +1285,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1413,9 +1339,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1470,9 +1393,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1527,9 +1447,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1584,9 +1501,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1641,9 +1555,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1698,9 +1609,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1755,9 +1663,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1812,9 +1717,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1869,9 +1771,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1926,9 +1825,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -1983,181 +1879,12 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
                "to": [
                   {
                      "key_code": "z",
-                     "modifiers": [
-                        "command"
-                     ]
-                  }
-               ],
-               "type": "basic"
-            }
-         ]
-      },
-      {
-         "description": "Space (Ctrl)",
-         "manipulators": [
-            {
-               "conditions": [
-                  {
-                     "bundle_identifiers": [
-                        "^org\\.virtualbox\\.app\\.VirtualBoxVM$",
-                        "^com\\.parallels\\.desktop\\.console$",
-                        "^org\\.vmware\\.fusion$",
-                        "^org\\.gnu\\.emacs$",
-                        "^org\\.gnu\\.Emacs$",
-                        "^com\\.jetbrains",
-                        "^com\\.microsoft\\.VSCode$",
-                        "^com\\.vscodium$",
-                        "^com\\.sublimetext\\.3$",
-                        "^net\\.kovidgoyal\\.kitty$",
-                        "^com\\.ScooterSoftware",
-                        "^com\\.citrix\\.XenAppViewer$",
-                        "^com\\.microsoft\\.rdc\\.macos$",
-                        "^com\\.alacritty$",
-                        "^io\\.alacritty$",
-                        "^co\\.zeit\\.hyper$",
-                        "^com\\.googlecode\\.iterm2$",
-                        "^com\\.apple\\.Terminal$",
-                        "^com\\.github\\.wez\\.wezterm$",
-                        "^com\\.mitchellh\\.ghostty$"
-                     ],
-                     "file_paths": [
-                        "Chrome Remote Desktop\\.app"
-                     ],
-                     "type": "frontmost_application_unless"
-                  }
-               ],
-               "from": {
-                  "key_code": "spacebar",
-                  "modifiers": {
-                     "mandatory": [
-                        "control"
-                     ],
-                     "optional": [
-                        "any"
-                     ]
-                  }
-               },
-               "to": [
-                  {
-                     "key_code": "spacebar",
-                     "modifiers": [
-                        "command"
-                     ]
-                  }
-               ],
-               "type": "basic"
-            }
-         ]
-      },
-      {
-         "description": "F1",
-         "manipulators": [
-            {
-               "conditions": [
-                  {
-                     "bundle_identifiers": [
-                        "^org\\.virtualbox\\.app\\.VirtualBoxVM$",
-                        "^com\\.parallels\\.desktop\\.console$",
-                        "^org\\.vmware\\.fusion$",
-                        "^org\\.gnu\\.emacs$",
-                        "^org\\.gnu\\.Emacs$",
-                        "^com\\.jetbrains",
-                        "^com\\.microsoft\\.VSCode$",
-                        "^com\\.vscodium$",
-                        "^com\\.sublimetext\\.3$",
-                        "^net\\.kovidgoyal\\.kitty$",
-                        "^com\\.ScooterSoftware",
-                        "^com\\.citrix\\.XenAppViewer$",
-                        "^com\\.microsoft\\.rdc\\.macos$",
-                        "^com\\.alacritty$",
-                        "^io\\.alacritty$",
-                        "^co\\.zeit\\.hyper$",
-                        "^com\\.googlecode\\.iterm2$",
-                        "^com\\.apple\\.Terminal$",
-                        "^com\\.github\\.wez\\.wezterm$",
-                        "^com\\.mitchellh\\.ghostty$"
-                     ],
-                     "file_paths": [
-                        "Chrome Remote Desktop\\.app"
-                     ],
-                     "type": "frontmost_application_unless"
-                  }
-               ],
-               "from": {
-                  "key_code": "f1",
-                  "modifiers": {
-                     "optional": [
-                        "any"
-                     ]
-                  }
-               },
-               "to": [
-                  {
-                     "key_code": "slash",
-                     "modifiers": [
-                        "command",
-                        "shift"
-                     ]
-                  }
-               ],
-               "type": "basic"
-            }
-         ]
-      },
-      {
-         "description": "F3",
-         "manipulators": [
-            {
-               "conditions": [
-                  {
-                     "bundle_identifiers": [
-                        "^org\\.virtualbox\\.app\\.VirtualBoxVM$",
-                        "^com\\.parallels\\.desktop\\.console$",
-                        "^org\\.vmware\\.fusion$",
-                        "^org\\.gnu\\.emacs$",
-                        "^org\\.gnu\\.Emacs$",
-                        "^com\\.jetbrains",
-                        "^com\\.microsoft\\.VSCode$",
-                        "^com\\.vscodium$",
-                        "^com\\.sublimetext\\.3$",
-                        "^net\\.kovidgoyal\\.kitty$",
-                        "^com\\.ScooterSoftware",
-                        "^com\\.citrix\\.XenAppViewer$",
-                        "^com\\.microsoft\\.rdc\\.macos$",
-                        "^com\\.alacritty$",
-                        "^io\\.alacritty$",
-                        "^co\\.zeit\\.hyper$",
-                        "^com\\.googlecode\\.iterm2$",
-                        "^com\\.apple\\.Terminal$",
-                        "^com\\.github\\.wez\\.wezterm$",
-                        "^com\\.mitchellh\\.ghostty$"
-                     ],
-                     "file_paths": [
-                        "Chrome Remote Desktop\\.app"
-                     ],
-                     "type": "frontmost_application_unless"
-                  }
-               ],
-               "from": {
-                  "key_code": "f3",
-                  "modifiers": {
-                     "optional": [
-                        "any"
-                     ]
-                  }
-               },
-               "to": [
-                  {
-                     "key_code": "g",
                      "modifiers": [
                         "command"
                      ]
@@ -2191,9 +1918,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2230,9 +1954,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2269,9 +1990,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2308,9 +2026,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2347,9 +2062,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2386,9 +2098,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2425,9 +2134,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2464,9 +2170,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2503,9 +2206,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2548,9 +2248,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2576,9 +2273,6 @@
                   "modifiers": {
                      "mandatory": [
                         "command"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2605,9 +2299,6 @@
                      "mandatory": [
                         "control",
                         "option"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2634,9 +2325,6 @@
                      "mandatory": [
                         "control",
                         "option"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2685,9 +2373,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2735,9 +2420,6 @@
                   "modifiers": {
                      "mandatory": [
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2785,9 +2467,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2835,9 +2514,6 @@
                   "modifiers": {
                      "mandatory": [
                         "option"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2877,9 +2553,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2919,9 +2592,6 @@
                      "mandatory": [
                         "control",
                         "shift"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2959,9 +2629,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -2999,9 +2666,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -3035,9 +2699,6 @@
                   "modifiers": {
                      "mandatory": [
                         "control"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -3068,11 +2729,7 @@
                ],
                "from": {
                   "key_code": "f5",
-                  "modifiers": {
-                     "optional": [
-                        "any"
-                     ]
-                  }
+                  "modifiers": { }
                },
                "to": [
                   {
@@ -3110,9 +2767,6 @@
                   "modifiers": {
                      "mandatory": [
                         "option"
-                     ],
-                     "optional": [
-                        "any"
                      ]
                   }
                },
@@ -3121,6 +2775,32 @@
                      "key_code": "tab",
                      "modifiers": [
                         "command"
+                     ]
+                  }
+               ],
+               "type": "basic"
+            }
+         ]
+      },
+      {
+         "description": "S (Command+Shift) -> Screenshot",
+         "manipulators": [
+            {
+               "from": {
+                  "key_code": "s",
+                  "modifiers": {
+                     "mandatory": [
+                        "command",
+                        "shift"
+                     ]
+                  }
+               },
+               "to": [
+                  {
+                     "key_code": "5",
+                     "modifiers": [
+                        "command",
+                        "shift"
                      ]
                   }
                ],
