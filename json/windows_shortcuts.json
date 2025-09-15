@@ -3127,6 +3127,35 @@
                "type": "basic"
             }
          ]
+      },
+      {
+         "description": "S (Command+Shift) -> Screenshot",
+         "manipulators": [
+            {
+               "from": {
+                  "key_code": "s",
+                  "modifiers": {
+                     "mandatory": [
+                        "command",
+                        "shift"
+                     ],
+                     "optional": [
+                        "any"
+                     ]
+                  }
+               },
+               "to": [
+                  {
+                     "key_code": "5",
+                     "modifiers": [
+                        "command",
+                        "shift"
+                     ]
+                  }
+               ],
+               "type": "basic"
+            }
+         ]
       }
    ],
    "title": "Windows Shortcuts"
